@@ -1,0 +1,51 @@
+{
+  "data_diagnosa_printer": {
+    "gejala": [
+      {"kode": "G01", "nama": "Hasil cetakannya ada beberapa garis tidak teratur"},
+      {"kode": "G02", "nama": "Warna terlihat bercampur"},
+      {"kode": "G03", "nama": "HeadCatridge terlihat cacat"},
+      {"kode": "G04", "nama": "Catridge tidak terdeteksi"},
+      {"kode": "G05", "nama": "Ketika dinyalakan terlihat normal"},
+      {"kode": "G06", "nama": "ketika dipakai untuk melakukan print terdengar bunyi keras seperti gear yang kesangkut sesuatu"},
+      {"kode": "G07", "nama": "Tidak dapat menarik kertas"},
+      {"kode": "G08", "nama": "Ketika di hidupkan, printer tidak jalan sama sekali"},
+      {"kode": "G09", "nama": "Lampu led kedap kedip"},
+      {"kode": "G10", "nama": "Printer tidak berfungsi sama sekali"},
+      {"kode": "G11", "nama": "Hasil Cetakan Terputus-putus, Buram dan Bergaris"},
+      {"kode": "G12", "nama": "Hasil print ngeblok"},
+      {"kode": "G13", "nama": "Tidak Ada Tinta Yang Keluar"},
+      {"kode": "G14", "nama": "Tinta Macet"},
+      {"kode": "G15", "nama": "Muncul peringatan General Error"},
+      {"kode": "G16", "nama": "Tidak dapat melakukan print resume catridge"},
+      {"kode": "G17", "nama": "Printer tidak berfungsi"},
+      {"kode": "G18", "nama": "muncul status printer pada monitor \"ink catriges cannot be recognized\""}
+    ],
+    "kerusakan": [
+      {"kode": "K01", "nama": "Catridge Rusak"},
+      {"kode": "K02", "nama": "ASF printer Epson( bunyi keras pada printer Epson)"},
+      {"kode": "K03", "nama": "Printer Epson (service required)"},
+      {"kode": "K04", "nama": "Kerusakan Head"},
+      {"kode": "K05", "nama": "Kerusakan chip catridge"}
+    ],
+    "aturan": [
+      {"rule_id": "R1", "kode_kerusakan": "K01", "cf_pakar": 0.8, "gejala": ["G01", "G02"]},
+      {"rule_id": "R2", "kode_kerusakan": "K01", "cf_pakar": 0.8, "gejala": ["G03", "G04"]},
+      {"rule_id": "R3", "kode_kerusakan": "K01", "cf_pakar": 0.9, "gejala": ["G01", "G02", "G04"]},
+      {"rule_id": "R4", "kode_kerusakan": "K01", "cf_pakar": 0.5, "gejala": ["G02", "G03", "G04"]},
+      {"rule_id": "R5", "kode_kerusakan": "K01", "cf_pakar": 1.0, "gejala": ["G01", "G02", "G03", "G04"]},
+      {"rule_id": "R6", "kode_kerusakan": "K02", "cf_pakar": 1.0, "gejala": ["G05", "G06", "G07"]},
+      {"rule_id": "R7", "kode_kerusakan": "K02", "cf_pakar": 0.8, "gejala": ["G05", "G07"]},
+      {"rule_id": "R8", "kode_kerusakan": "K03", "cf_pakar": 1.0, "gejala": ["G08", "G09"]},
+      {"rule_id": "R9", "kode_kerusakan": "K04", "cf_pakar": 0.8, "gejala": ["G10", "G11"]},
+      {"rule_id": "R10", "kode_kerusakan": "K04", "cf_pakar": 0.5, "gejala": ["G12", "G13"]},
+      {"rule_id": "R11", "kode_kerusakan": "K04", "cf_pakar": 0.8, "gejala": ["G10", "G11", "G13"]},
+      {"rule_id": "R12", "kode_kerusakan": "K04", "cf_pakar": 1.0, "gejala": ["G10", "G11", "G12", "G13"]},
+      {"rule_id": "R13", "kode_kerusakan": "K05", "cf_pakar": 0.5, "gejala": ["G14", "G15"]},
+      {"rule_id": "R14", "kode_kerusakan": "K05", "cf_pakar": 0.5, "gejala": ["G15", "G16"]},
+      {"rule_id": "R15", "kode_kerusakan": "K05", "cf_pakar": 0.8, "gejala": ["G14", "G15", "G16"]},
+      {"rule_id": "R16", "kode_kerusakan": "K05", "cf_pakar": 0.8, "gejala": ["G15", "G16", "G17", "G18"]},
+      {"rule_id": "R17", "kode_kerusakan": "K05", "cf_pakar": 0.8, "gejala": ["G14", "G15", "G16", "G17"]},
+      {"rule_id": "R18", "kode_kerusakan": "K05", "cf_pakar": 1.0, "gejala": ["G14", "G15", "G16", "G17", "G18"]}
+    ]
+  }
+}
